@@ -1,3 +1,9 @@
+// Entry: an empty mug pleading for a 3 PM refill.
+// The humor comes from the mug acting like an exhausted coworker.
+// It claims to run on fumes and desk dust by mid-afternoon.
+// A refill is requested before the mug starts judging choices.
+// The joke lands with a list the mug says it already prepared.
+// Output is a single line, checked to stay within 160 characters.
 // Empty Mug, 3 PM — one text, 160 characters.
 // Writes the mug's afternoon refill plea to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
