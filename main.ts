@@ -1,3 +1,12 @@
+// Afternoon slump humor, served from ceramic point of view.
+// The mug has watched deadlines, meetings, and cold leftovers.
+// Now its patience is thinner than the coffee ring inside.
+// Three o'clock arrives like a tiny office alarm clock.
+// Refill is framed as rescue, not merely another drink.
+// Desk dust adds a suitably exhausted workplace texture.
+// The threatened judgment gives the object comic personality.
+// A prepared list implies this grievance has history.
+// Short setup, clear voice, and a playful final sting.
 // Entry: an empty mug pleading for a 3 PM refill.
 // The humor comes from the mug acting like an exhausted coworker.
 // It claims to run on fumes and desk dust by mid-afternoon.
